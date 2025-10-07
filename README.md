@@ -1,0 +1,2 @@
+# quantiqueminds
+Website for QuantiqueMinds
